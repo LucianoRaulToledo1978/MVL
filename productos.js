@@ -13,7 +13,9 @@ window.PRODUCTOS = [
   {id:'ALM-006',nombre:'Fernet Branca',detalle:'1L',categoria:'almacen',precio:16000,imagen:'Fernet-Branca.jpg'},
 
 
-    {id:'ALM-007',nombre:'Armatron',detalle:'jueguete',categoria:'Juguete',precio:26000,imagen:'imagenes2/armatron.jpg'},
+    {id:'ALM-007',nombre:'Armatron',detalle:'jueguete',categoria:'jugueteria',precio:26000,imagen:'imagenes2/armatron.jpg'},
+    {id:'ALM-008',nombre:'citypolice',detalle:'jueguete',categoria:'jugueteria',precio:29600,imagen:'imagenes2/citypolice.jpg'},
+
 
 
 
