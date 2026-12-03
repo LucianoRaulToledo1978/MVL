@@ -8,7 +8,7 @@ window.PRODUCTOS = [
   {id:'ALM-007',nombre:'Armatron',detalle:'jueguete',categoria:'jugueteria',precio:26000,imagen:'imagenes2/armatron.jpg'},
   {id:'ALM-008',nombre:'citypolice',detalle:'jueguete',categoria:'jugueteria',precio:29600,imagen:'imagenes2/citypolice.jpg'},
   {id:'ALM-009',nombre:'cross',detalle:'jueguete',categoria:'jugueteria',precio:"000",imagen:'imagenes2/cross.jpg'},
-  {id:'ALM-010',nombre:'diyset',detalle:'jueguete',categoria:'jugueteria',precio:28000,imagen:'imagenes2/diytset.jpeg'},
+  {id:'ALM-010',nombre:'diyset',detalle:'jueguete',categoria:'jugueteria',precio:28000,imagen:'imagenes2/diyset.jpeg'},
   {id:'ALM-011',nombre:'Fire',detalle:'jueguete',categoria:'jugueteria',precio:34000,imagen:'imagenes2/fire.jpg'},
   {id:'ALM-012',nombre:'Glows',detalle:'jueguete',categoria:'jugueteria',precio:27000,imagen:'imagenes2/glows.jpeg'},
   {id:'ALM-013',nombre:'Gospeed',detalle:'jueguete',categoria:'jugueteria',precio:27000,imagen:'imagenes2/gospeed.jpg'},
